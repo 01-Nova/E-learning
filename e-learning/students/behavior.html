@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Behavior</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body { font-family: Arial; margin: 0; }
+
+        .navbar {
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        .sidebar {
+            width: 200px;
+            height: 100vh;
+            background: #f4f4f4;
+            float: left;
+            padding: 10px;
+        }
+
+        .sidebar a {
+            display: block;
+            margin: 10px 0;
+            text-decoration: none;
+            color: black;
+        }
+
+        .content {
+            margin-left: 220px;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">My Behavior</div>
+
+<div class="sidebar">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="lessons.html">Lessons</a>
+    <a href="homework.html">Homework</a>
+    <a href="grades.html">Grades</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="behavior.html">Behavior</a>
+</div>
+
+<div class="content">
+    <h2>Behavior Records</h2>
+
+    <table>
+        <tr>
+            <th>Type</th>
+            <th>Note</th>
+            <th>Date</th>
+        </tr>
+
+        <tr>
+            <td>POSITIVE</td>
+            <td>Good participation in class</td>
+            <td>2026-04-20</td>
+        </tr>
+
+        <tr>
+            <td>NEGATIVE</td>
+            <td>Did not complete homework</td>
+            <td>2026-04-21</td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>

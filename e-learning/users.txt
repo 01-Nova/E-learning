@@ -1,0 +1,4 @@
+
+'admin@test.com',   'password' => 'admin123'
+'teacher@test.com', 'password' => 'teacher123'
+'student@test.com', 'password' => 'student123'

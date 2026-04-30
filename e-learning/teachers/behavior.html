@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Behavior</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body { font-family: Arial; margin: 0; }
+
+        .navbar {
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        .sidebar {
+            width: 200px;
+            height: 100vh;
+            background: #f4f4f4;
+            float: left;
+            padding: 10px;
+        }
+
+        .sidebar a {
+            display: block;
+            margin: 10px 0;
+            text-decoration: none;
+            color: black;
+        }
+
+        .content {
+            margin-left: 220px;
+            padding: 20px;
+        }
+
+        input, select, textarea {
+            padding: 5px;
+            margin: 5px;
+            width: 200px;
+        }
+
+        button { padding: 5px 10px; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">Behavior Records</div>
+
+<div class="sidebar">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="lessons.html">Lessons</a>
+    <a href="homework.html">Homework</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="behavior.html">Behavior</a>
+    <a href="grades.html">Grades</a>
+</div>
+
+<div class="content">
+    <h2>Add Behavior Note</h2>
+
+    <select>
+        <option>Select Student</option>
+        <option>Omar Khalid</option>
+        <option>Lina Karim</option>
+    </select>
+
+    <select>
+        <option>POSITIVE</option>
+        <option>NEGATIVE</option>
+    </select>
+
+    <br>
+
+    <textarea placeholder="Write note..."></textarea><br>
+
+    <button>Save</button>
+
+    <h3>Behavior List</h3>
+
+    <table>
+        <tr>
+            <th>Student</th>
+            <th>Type</th>
+            <th>Note</th>
+        </tr>
+
+        <tr>
+            <td>Omar Khalid</td>
+            <td>POSITIVE</td>
+            <td>Very active in class</td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
