@@ -1,79 +1,437 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Teacher Dashboard</title>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Teacher Dashboard</title>
 
-    <style>
-        body { font-family: Arial; margin: 0; }
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
 
-        .navbar {
-            background: #333;
-            color: white;
-            padding: 10px;
-        }
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
 
-        .sidebar {
-            width: 200px;
-            height: 100vh;
-            background: #f4f4f4;
-            float: left;
-            padding: 10px;
-        }
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
 
-        .sidebar a {
-            display: block;
-            margin: 10px 0;
-            text-decoration: none;
-            color: black;
-        }
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+    <link rel="stylesheet" href="../assets/css/components/sidebar.css" />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="stylesheet" href="../assets/css/pages/teacher/dashboard.css" />
 
-        .content {
-            margin-left: 220px;
-            padding: 20px;
-        }
+  
 
-        .card {
-            display: inline-block;
-            width: 150px;
-            padding: 15px;
-            margin: 10px;
-            background: #eee;
-            text-align: center;
-        }
-    </style>
 </head>
 <body>
 
-<div class="navbar">Teacher Dashboard</div>
+  <!-- SIDEBAR -->
 
-<div class="sidebar">
-    <a href="dashboard.html">Dashboard</a>
-    <a href="lessons.html">Lessons</a>
-    <a href="homework.html">Homework</a>
-    <a href="attendance.html">Attendance</a>
-    <a href="behavior.html">Behavior</a>
-    <a href="grades.html">Grades</a>
-</div>
+  <div class="sidebar">
 
-<div class="content">
-    <h2>Welcome Teacher</h2>
-
-    <div class="card">
-        <h3>3</h3>
-        <p>Classes</p>
+    <div class="brand">
+      Teacher Panel
     </div>
 
-    <div class="card">
-        <h3>5</h3>
-        <p>Lessons</p>
+    <a href="dashboard.html" class="active">
+      <i class="bi bi-grid"></i>
+      <span>Dashboard</span>
+    </a>
+
+    <a href="classes.html">
+      <i class="bi bi-easel2"></i>
+      <span>My Classes</span>
+    </a>
+
+    <a href="students.html">
+      <i class="bi bi-people"></i>
+      <span>Students</span>
+    </a>
+
+    <a href="attendance.html">
+      <i class="bi bi-calendar-check"></i>
+      <span>Attendance</span>
+    </a>
+
+    <a href="homework.html">
+      <i class="bi bi-journal-text"></i>
+      <span>Homework</span>
+    </a>
+
+    <a href="assignments.html">
+      <i class="bi bi-file-earmark-text"></i>
+      <span>Assignments</span>
+    </a>
+
+    <a href="quizzes.html">
+      <i class="bi bi-patch-question"></i>
+      <span>Quizzes</span>
+    </a>
+
+    <a href="behavior.html">
+      <i class="bi bi-emoji-smile"></i>
+      <span>Behavior</span>
+    </a>
+
+    <a href="grades.html">
+      <i class="bi bi-bar-chart"></i>
+      <span>Grades</span>
+    </a>
+
+    <a href="settings.html">
+      <i class="bi bi-gear"></i>
+      <span>Settings</span>
+    </a>
+
+  </div>
+
+  <!-- MAIN -->
+
+  <div class="main">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+      <div class="page-title">
+        <h2>Teacher Dashboard</h2>
+      </div>
+
+      <div class="d-flex gap-2">
+
+        <button class="btn btn-primary btn-custom">
+          <i class="bi bi-plus-circle me-2"></i>
+          Add Homework
+        </button>
+
+        <button class="btn btn-dark btn-custom">
+          <i class="bi bi-patch-plus me-2"></i>
+          Create Quiz
+        </button>
+
+      </div>
+
     </div>
 
-    <div class="card">
-        <h3>10</h3>
-        <p>Students</p>
+    <!-- OVERVIEW -->
+
+    <div class="row">
+
+      <div class="col-lg-3 col-md-6">
+
+        <div class="card-box overview-card">
+
+          <div class="d-flex justify-content-between align-items-center">
+
+            <div>
+              <div class="card-title-custom">
+                Total Classes
+              </div>
+
+              <div class="card-number">
+                5
+              </div>
+            </div>
+
+            <div class="overview-icon">
+              <i class="bi bi-easel2"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+
+        <div class="card-box overview-card">
+
+          <div class="d-flex justify-content-between align-items-center">
+
+            <div>
+              <div class="card-title-custom">
+                Students
+              </div>
+
+              <div class="card-number">
+                132
+              </div>
+            </div>
+
+            <div class="overview-icon">
+              <i class="bi bi-people"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+
+        <div class="card-box overview-card">
+
+          <div class="d-flex justify-content-between align-items-center">
+
+            <div>
+              <div class="card-title-custom">
+                Homework
+              </div>
+
+              <div class="card-number">
+                14
+              </div>
+            </div>
+
+            <div class="overview-icon">
+              <i class="bi bi-journal-text"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+
+        <div class="card-box overview-card">
+
+          <div class="d-flex justify-content-between align-items-center">
+
+            <div>
+              <div class="card-title-custom">
+                Quizzes
+              </div>
+
+              <div class="card-number">
+                6
+              </div>
+            </div>
+
+            <div class="overview-icon">
+              <i class="bi bi-patch-question"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
     </div>
-</div>
+
+    <!-- MY CLASSES -->
+
+    <div class="card-box">
+
+      <div class="section-title">
+        My Classes
+      </div>
+
+      <!-- CLASS -->
+
+      <div class="class-card">
+
+        <div class="class-header">
+
+          <div>
+
+            <div class="class-name">
+              Grade 1 - Class A
+            </div>
+
+            <div class="student-count">
+              25 Students
+            </div>
+
+          </div>
+
+          <div class="action-buttons">
+
+            <button class="btn btn-outline-primary btn-sm">
+              <i class="bi bi-calendar-check me-1"></i>
+              Attendance
+            </button>
+
+            <button class="btn btn-outline-success btn-sm">
+              <i class="bi bi-journal-plus me-1"></i>
+              Homework
+            </button>
+
+            <button class="btn btn-outline-dark btn-sm">
+              <i class="bi bi-patch-plus me-1"></i>
+              Quiz
+            </button>
+
+            <button class="btn btn-outline-warning btn-sm">
+              <i class="bi bi-emoji-smile me-1"></i>
+              Behavior
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- STUDENTS -->
+
+        <div class="table-responsive">
+
+          <table class="table align-middle">
+
+            <thead>
+              <tr>
+                <th>Student</th>
+                <th>Attendance</th>
+                <th>Behavior</th>
+                <th>Mark</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+
+                <td>Ahmed Ali</td>
+
+                <td>
+                  <span class="badge bg-success">
+                    Present
+                  </span>
+                </td>
+
+                <td>
+                  <span class="badge-positive">
+                    Positive
+                  </span>
+                </td>
+
+                <td>92</td>
+
+                <td>
+                  <button class="btn btn-sm btn-light">
+                    <i class="bi bi-three-dots"></i>
+                  </button>
+                </td>
+
+              </tr>
+
+              <tr>
+
+                <td>Sarah Hasan</td>
+
+                <td>
+                  <span class="badge bg-danger">
+                    Absent
+                  </span>
+                </td>
+
+                <td>
+                  <span class="badge-negative">
+                    Negative
+                  </span>
+                </td>
+
+                <td>76</td>
+
+                <td>
+                  <button class="btn btn-sm btn-light">
+                    <i class="bi bi-three-dots"></i>
+                  </button>
+                </td>
+
+              </tr>
+
+              <tr>
+
+                <td>Mohammed Omar</td>
+
+                <td>
+                  <span class="badge bg-success">
+                    Present
+                  </span>
+                </td>
+
+                <td>
+                  <span class="badge-positive">
+                    Positive
+                  </span>
+                </td>
+
+                <td>88</td>
+
+                <td>
+                  <button class="btn btn-sm btn-light">
+                    <i class="bi bi-three-dots"></i>
+                  </button>
+                </td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+      <!-- SECOND CLASS -->
+
+      <div class="class-card">
+
+        <div class="class-header">
+
+          <div>
+
+            <div class="class-name">
+              Grade 2 - Class B
+            </div>
+
+            <div class="student-count">
+              19 Students
+            </div>
+
+          </div>
+
+          <div class="action-buttons">
+
+            <button class="btn btn-outline-primary btn-sm">
+              Attendance
+            </button>
+
+            <button class="btn btn-outline-success btn-sm">
+              Homework
+            </button>
+
+            <button class="btn btn-outline-dark btn-sm">
+              Quiz
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Teachers Management</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../assets/css/components/sidebar.css" />
+  <link rel="stylesheet" href="../assets/css/pages/admin/teacher.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <div class="brand">
+      E-Learning
+    </div>
+
+    <a href="dashboard.html">
+      <i class="bi bi-grid"></i>
+      Dashboard
+    </a>
+
+    <a href="grades.html">
+      <i class="bi bi-easel2"></i>
+      Classes & Grades
+    </a>
+
+    <a href="students.html">
+      <i class="bi bi-people"></i>
+      Students
+    </a>
+
+    <a href="teachers.html" class="active">
+      <i class="bi bi-person-workspace"></i>
+      Teachers
+    </a>
+
+    <a href="year.html">
+      <i class="bi bi-calendar-range"></i>
+      Academic Years
+    </a>
+
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+      <div class="page-title">
+        <h2>Teachers Management</h2>
+        <p>Manage teachers, subjects and yearly assignments</p>
+      </div>
+
+      <div class="d-flex gap-2">
+
+        <button
+          class="btn btn-primary btn-custom"
+          data-bs-toggle="modal"
+          data-bs-target="#assignTeacherModal"
+        >
+          <i class="bi bi-plus-circle me-2"></i>
+          Add Teacher
+        </button>
+
+        <button class="btn btn-dark btn-custom">
+          <i class="bi bi-download me-2"></i>
+          Export
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- STATS -->
+    <div class="row">
+
+      <div class="col-lg-3 col-md-6">
+        <div class="card-box stat-card">
+          <div>
+            <div class="text-muted">Total Teachers</div>
+            <h3 class="fw-bold mt-2">84</h3>
+          </div>
+          <div class="badge-custom">Teachers</div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="card-box stat-card">
+          <div>
+            <div class="text-muted">Subjects</div>
+            <h3 class="fw-bold mt-2">21</h3>
+          </div>
+          <div class="badge-custom">Subjects</div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="card-box stat-card">
+          <div>
+            <div class="text-muted">Academic Year</div>
+            <h3 class="fw-bold mt-2">2025 - 2026</h3>
+          </div>
+          <div class="badge-custom">Current</div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="card-box stat-card">
+          <div>
+            <div class="text-muted">Previous Years</div>
+            <h3 class="fw-bold mt-2">5</h3>
+          </div>
+          <div class="badge-custom">History</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- TEACHERS -->
+    <div class="card-box">
+
+      <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+
+        <div>
+          <h4 class="fw-bold mb-1">
+            Teachers List
+          </h4>
+
+          <div class="text-muted">
+            Teachers can teach multiple subjects
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FILTER -->
+      <div class="filter-box">
+
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Search teacher..."
+          style="max-width:250px;"
+        >
+
+        <select class="form-select" style="max-width:220px;">
+          <option>All Subjects</option>
+          <option>Mathematics</option>
+          <option>Physics</option>
+          <option>English</option>
+        </select>
+
+        <select class="form-select" style="max-width:220px;">
+          <option>2025 - 2026</option>
+          <option>2024 - 2025</option>
+          <option>2023 - 2024</option>
+        </select>
+
+      </div>
+
+      <!-- GRID -->
+      <div class="row g-4">
+
+        <!-- TEACHER -->
+        <div class="col-lg-4 col-md-6">
+
+          <div class="teacher-card">
+
+            <div class="teacher-header">
+
+              <div class="teacher-avatar">
+                AH
+              </div>
+
+              <div>
+                <h5>Ahmed Hassan</h5>
+                <p>Senior Teacher</p>
+              </div>
+
+            </div>
+
+            <div class="teacher-info">
+
+              <div class="info-item">
+                <i class="bi bi-envelope"></i>
+                ahmed@gmail.com
+              </div>
+
+              <div class="info-item">
+                <i class="bi bi-mortarboard"></i>
+                Grades: 1,2,3
+              </div>
+
+              <div class="info-item">
+                <i class="bi bi-door-open"></i>
+                Classes: A,B,C
+              </div>
+
+              <div class="info-item">
+                <i class="bi bi-calendar-check"></i>
+                2025 - 2026
+              </div>
+
+            </div>
+
+            <!-- SUBJECTS -->
+            <div class="subject-tags">
+
+              <div class="subject-tag">
+                Mathematics
+              </div>
+
+              <div class="subject-tag">
+                Algebra
+              </div>
+
+              <div class="subject-tag">
+                Geometry
+              </div>
+
+            </div>
+
+            <!-- HISTORY -->
+            <div class="mb-4">
+
+              <h6 class="fw-bold mb-3">
+                Previous Years
+              </h6>
+
+              <table class="table table-bordered history-table">
+
+                <thead>
+                  <tr>
+                    <th>Year</th>
+                    <th>Subjects</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+
+                  <tr>
+                    <td>2024 - 2025</td>
+                    <td>Mathematics, Algebra</td>
+                  </tr>
+
+                  <tr>
+                    <td>2023 - 2024</td>
+                    <td>Geometry</td>
+                  </tr>
+
+                </tbody>
+
+              </table>
+
+            </div>
+
+            <div class="teacher-footer">
+
+              <div class="status-active">
+                Active
+              </div>
+
+              <div class="dropdown">
+
+                <button
+                  class="btn btn-light btn-sm"
+                  data-bs-toggle="dropdown"
+                >
+                  <i class="bi bi-three-dots"></i>
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      <i class="bi bi-eye me-2"></i>
+                      View Profile
+                    </a>
+                  </li>
+
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#"
+                      data-bs-toggle="modal"
+                      data-bs-target="#assignTeacherModal"
+                    >
+                      <i class="bi bi-diagram-3 me-2"></i>
+                      Assign
+                    </a>
+                  </li>
+
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      <i class="bi bi-clock-history me-2"></i>
+                      Previous Years
+                    </a>
+                  </li>
+
+                  <li>
+                    <a class="dropdown-item text-danger" href="#">
+                      <i class="bi bi-trash me-2"></i>
+                      Delete
+                    </a>
+                  </li>
+
+                </ul>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal fade" id="assignTeacherModal" tabindex="-1">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+      <div
+        class="modal-content border-0"
+        style="
+          border-radius:30px;
+          overflow:hidden;
+        "
+      >
+
+        <!-- HEADER -->
+        <div
+          class="modal-header border-0"
+          style="
+            background:linear-gradient(135deg,#4f46e5,#6366f1);
+            padding:30px;
+          "
+        >
+
+          <div class="text-white">
+
+            <h3 class="fw-bold mb-1">
+              Teacher Assignment
+            </h3>
+
+            <div style="opacity:.9;">
+              Assign multiple subjects & yearly classes
+            </div>
+
+          </div>
+
+          <button
+            type="button"
+            class="btn-close btn-close-white"
+            data-bs-dismiss="modal"
+          ></button>
+
+        </div>
+
+        <!-- BODY -->
+        <div class="modal-body p-4">
+
+          <div class="row g-4">
+
+            <!-- YEAR -->
+            <div class="col-md-6">
+
+              <label class="form-label fw-semibold mb-2">
+                Academic Year
+              </label>
+
+              <select class="form-select">
+
+                <option>2025 - 2026</option>
+                <option>2024 - 2025</option>
+                <option>2023 - 2024</option>
+
+              </select>
+
+            </div>
+
+            <!-- STATUS -->
+            <div class="col-md-6">
+
+              <label class="form-label fw-semibold mb-2">
+                Status
+              </label>
+
+              <select class="form-select">
+
+                <option>Active</option>
+                <option>Inactive</option>
+
+              </select>
+
+            </div>
+
+            <!-- SUBJECTS -->
+            <div class="col-12">
+
+              <label class="form-label fw-semibold mb-3">
+                Subjects
+              </label>
+
+              <div class="d-flex flex-wrap gap-2">
+
+                <input type="checkbox" class="btn-check" id="s1">
+                <label class="btn btn-outline-success rounded-pill px-4" for="s1">
+                  Mathematics
+                </label>
+
+                <input type="checkbox" class="btn-check" id="s2">
+                <label class="btn btn-outline-success rounded-pill px-4" for="s2">
+                  Algebra
+                </label>
+
+                <input type="checkbox" class="btn-check" id="s3">
+                <label class="btn btn-outline-success rounded-pill px-4" for="s3">
+                  Geometry
+                </label>
+
+                <input type="checkbox" class="btn-check" id="s4">
+                <label class="btn btn-outline-success rounded-pill px-4" for="s4">
+                  Physics
+                </label>
+
+                <input type="checkbox" class="btn-check" id="s5">
+                <label class="btn btn-outline-success rounded-pill px-4" for="s5">
+                  English
+                </label>
+
+              </div>
+
+            </div>
+
+            <!-- GRADES -->
+            <div class="col-md-6">
+
+              <label class="form-label fw-semibold mb-3">
+                Grades
+              </label>
+
+              <div class="d-flex flex-wrap gap-2">
+
+                <input type="checkbox" class="btn-check" id="g1">
+                <label class="btn btn-outline-primary rounded-pill px-4" for="g1">
+                  Grade 1
+                </label>
+
+                <input type="checkbox" class="btn-check" id="g2">
+                <label class="btn btn-outline-primary rounded-pill px-4" for="g2">
+                  Grade 2
+                </label>
+
+                <input type="checkbox" class="btn-check" id="g3">
+                <label class="btn btn-outline-primary rounded-pill px-4" for="g3">
+                  Grade 3
+                </label>
+
+              </div>
+
+            </div>
+
+            <!-- CLASSES -->
+            <div class="col-md-6">
+
+              <label class="form-label fw-semibold mb-3">
+                Classes
+              </label>
+
+              <div class="d-flex flex-wrap gap-2">
+
+                <input type="checkbox" class="btn-check" id="c1">
+                <label class="btn btn-outline-dark rounded-pill px-4" for="c1">
+                  Class A
+                </label>
+
+                <input type="checkbox" class="btn-check" id="c2">
+                <label class="btn btn-outline-dark rounded-pill px-4" for="c2">
+                  Class B
+                </label>
+
+                <input type="checkbox" class="btn-check" id="c3">
+                <label class="btn btn-outline-dark rounded-pill px-4" for="c3">
+                  Class C
+                </label>
+
+              </div>
+
+            </div>
+
+            <!-- NOTES -->
+            <div class="col-12">
+
+              <label class="form-label fw-semibold mb-2">
+                Notes
+              </label>
+
+              <textarea
+                class="form-control"
+                rows="4"
+                placeholder="Additional notes..."
+                style="
+                  border-radius:18px;
+                  resize:none;
+                "
+              ></textarea>
+
+            </div>
+
+            <!-- HISTORY -->
+            <div class="col-12">
+
+              <div
+                style="
+                  background:#f8fafc;
+                  border-radius:24px;
+                  padding:24px;
+                "
+              >
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+
+                  <h6 class="fw-bold mb-0">
+                    Previous Academic Years
+                  </h6>
+
+                  <span class="badge bg-dark">
+                    History
+                  </span>
+
+                </div>
+
+                <table class="table align-middle">
+
+                  <thead>
+                    <tr>
+                      <th>Year</th>
+                      <th>Subjects</th>
+                      <th>Grades</th>
+                      <th>Classes</th>
+                    </tr>
+                  </thead>
+
+                  <tbody>
+
+                    <tr>
+                      <td>2024 - 2025</td>
+                      <td>Mathematics, Algebra</td>
+                      <td>1,2</td>
+                      <td>A,B</td>
+                    </tr>
+
+                    <tr>
+                      <td>2023 - 2024</td>
+                      <td>Geometry</td>
+                      <td>3</td>
+                      <td>C</td>
+                    </tr>
+
+                  </tbody>
+
+                </table>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="modal-footer border-0 p-4">
+
+          <button
+            type="button"
+            class="btn btn-light px-4"
+            data-bs-dismiss="modal"
+            style="
+              height:50px;
+              border-radius:14px;
+            "
+          >
+            Cancel
+          </button>
+
+          <button
+            type="button"
+            class="btn btn-primary px-4"
+            style="
+              height:50px;
+              border-radius:14px;
+              background:#4f46e5;
+              border:none;
+              font-weight:600;
+            "
+          >
+            Save Assignment
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- BOOTSTRAP -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

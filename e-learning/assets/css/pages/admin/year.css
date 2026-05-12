@@ -1,0 +1,151 @@
+
+    body {
+      background: #f5f7fb;
+    }
+
+    .main {
+      margin-left: 260px;
+      padding: 32px;
+    }
+
+    .page-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .page-title h2 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+
+    .page-title p {
+      color: #6b7280;
+      margin: 0;
+    }
+
+    .glass-card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow:
+        0 10px 25px rgba(0,0,0,0.05);
+      border: 1px solid #eef2f7;
+    }
+
+    .form-control,
+    .form-select {
+      height: 52px;
+      border-radius: 14px;
+      border: 1px solid #dbe2ea;
+      box-shadow: none !important;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: #4f46e5;
+    }
+
+    .form-label {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #374151;
+    }
+
+    .btn-primary {
+      height: 52px;
+      border-radius: 14px;
+      padding: 0 24px;
+      font-weight: 600;
+      background: #4f46e5;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background: #4338ca;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 20px;
+    }
+
+    .year-card {
+      border: 1px solid #edf1f7;
+      border-radius: 20px;
+      padding: 20px;
+      transition: 0.25s;
+      background: #fff;
+      height: 100%;
+    }
+
+    .year-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    }
+
+    .year-name {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: #111827;
+    }
+
+    .year-info {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    .badge-active {
+      background: rgba(34,197,94,0.15);
+      color: #16a34a;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .badge-closed {
+      background: rgba(239,68,68,0.12);
+      color: #dc2626;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .year-actions {
+      margin-top: 18px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-soft {
+      border: none;
+      background: #f3f4f6;
+      color: #374151;
+      border-radius: 12px;
+      padding: 10px 16px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .btn-soft:hover {
+      background: #e5e7eb;
+    }
+
+    @media(max-width: 991px) {
+      .main {
+        margin-left: 0;
+      }
+    }

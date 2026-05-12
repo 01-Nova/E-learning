@@ -1,0 +1,14 @@
+/* Color Set */
+:root {
+      --sidebar: #111827;
+      --sidebar-hover: #1f2937;
+      --primary: #6366f1;
+      --primary-light: #eef2ff;
+      --border: #e5e7eb;
+      --card: #ffffff;
+      --text-light: #6b7280;
+    }
+/* Global Styles */
+    * {
+      font-family: 'Inter', sans-serif;
+    }

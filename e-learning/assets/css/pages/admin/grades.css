@@ -1,0 +1,140 @@
+
+  body{
+    background: #f5f7fb;
+    margin: 0;
+  }
+
+  /* MAIN */
+  .main{
+    margin-left: 260px;
+    padding: 30px;
+  }
+
+  .topbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .page-title h2{
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .page-title p{
+    color: var(--text-light);
+    margin: 0;
+  }
+
+  .card-box{
+    background: var(--card);
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    margin-bottom: 24px;
+    border: 1px solid var(--border);
+  }
+
+  .card-title{
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+
+  .grade-card{
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 18px;
+    transition: .2s;
+  }
+
+  .grade-card:hover{
+    border-color: var(--primary);
+    transform: translateY(-2px);
+  }
+
+  .grade-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .grade-name{
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .class-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .class-item{
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    min-width: 220px;
+    flex: 1;
+  }
+
+  .class-item h6{
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .student-count{
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .student-list{
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    max-height: 120px;
+    overflow-y: auto;
+  }
+
+  .student-list div{
+    font-size: 14px;
+    padding: 5px 0;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  .student-list div:last-child{
+    border-bottom: none;
+  }
+
+  .btn-custom{
+    border-radius: 12px;
+    font-weight: 600;
+    padding: 10px 18px;
+  }
+
+  .badge-custom{
+    background: var(--primary-light);
+    color: var(--primary);
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  @media(max-width: 900px){
+
+    .main{
+      margin-left: 0;
+    }
+
+  }
